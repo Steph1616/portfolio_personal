@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Stephano</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gallery.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h3>Stephano<span style="color:var(--accent)">.</span></h3>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <i class="fas fa-moon" id="theme"></i>
+    <i class="fas fa-bars menu-btn" id="menu"></i>
+  </div>
+</header>
+
+<main>
+  <!-- Gallery Hero Section -->
+  <section class="gallery-hero reveal">
+    <div class="gallery-hero-container">
+      <h1 class="gallery-title gradient-text">My Gallery</h1>
+      <p class="gallery-subtitle">A visual journey through my photography, creative moments, and personal experiences.</p>
+      <div class="gallery-stats">
+        <div class="gallery-stat">
+          <div class="stat-number">4</div>
+          <div class="stat-label">Categories</div>
+        </div>
+        <div class="gallery-stat">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Photos</div>
+        </div>
+        <div class="gallery-stat">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Years</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Categories -->
+  <section class="gallery-categories reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Categories</h2>
+        <p class="section-subtitle">Explore different themes and styles of my photography work.</p>
+      </div>
+
+      <div class="categories-grid">
+        <!-- Nature Photography -->
+        <div class="category-card">
+          <div class="category-image nature-img">
+            <div class="image-overlay">
+              <i class="fas fa-mountain"></i>
+              <h3>Nature Photography</h3>
+            </div>
+          </div>
+          <div class="category-content">
+            <h4>Nature & Landscapes</h4>
+            <p>Beautiful landscapes, wildlife, and natural scenes captured in various locations.</p>
+            <div class="category-tags">
+              <span>Landscapes</span>
+              <span>Wildlife</span>
+              <span>Seasons</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Urban Shots -->
+        <div class="category-card">
+          <div class="category-image urban-img">
+            <div class="image-overlay">
+              <i class="fas fa-city"></i>
+              <h3>Urban Shots</h3>
+            </div>
+          </div>
+          <div class="category-content">
+            <h4>City & Architecture</h4>
+            <p>Urban landscapes, architectural details, and city life photography.</p>
+            <div class="category-tags">
+              <span>Architecture</span>
+              <span>Street</span>
+              <span>Night</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Workspace -->
+        <div class="category-card">
+          <div class="category-image workspace-img">
+            <div class="image-overlay">
+              <i class="fas fa-desktop"></i>
+              <h3>Workspace</h3>
+            </div>
+          </div>
+          <div class="category-content">
+            <h4>Creative Workspace</h4>
+            <p>My development setup, creative environment, and productive spaces.</p>
+            <div class="category-tags">
+              <span>Setup</span>
+              <span>Productivity</span>
+              <span>Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Travel -->
+        <div class="category-card">
+          <div class="category-image travel-img">
+            <div class="image-overlay">
+              <i class="fas fa-plane"></i>
+              <h3>Travel Photos</h3>
+            </div>
+          </div>
+          <div class="category-content">
+            <h4>Travel & Culture</h4>
+            <p>Cultural experiences, travel moments, and adventures from around the world.</p>
+            <div class="category-tags">
+              <span>Culture</span>
+              <span>Adventure</span>
+              <span>Memories</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Gallery -->
+  <section class="featured-gallery reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Featured Photos</h2>
+        <p class="section-subtitle">Highlighted photographs from my collection.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <div class="photo-frame">
+            <div class="photo-placeholder nature-featured">
+              <i class="fas fa-tree"></i>
+              <span>Forest Trail</span>
+            </div>
+          </div>
+          <div class="photo-info">
+            <h4>Morning in the Forest</h4>
+            <p>Sunlight filtering through trees on a misty morning hike.</p>
+            <div class="photo-details">
+              <span><i class="fas fa-camera"></i> DSLR</span>
+              <span><i class="fas fa-calendar"></i> 2024</span>
+              <span><i class="fas fa-map-marker-alt"></i> National Park</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="photo-frame">
+            <div class="photo-placeholder urban-featured">
+              <i class="fas fa-building"></i>
+              <span>City Skyline</span>
+            </div>
+          </div>
+          <div class="photo-info">
+            <h4>Urban Sunset</h4>
+            <p>Golden hour over the city skyline from a rooftop perspective.</p>
+            <div class="photo-details">
+              <span><i class="fas fa-camera"></i> Mirrorless</span>
+              <span><i class="fas fa-calendar"></i> 2023</span>
+              <span><i class="fas fa-map-marker-alt"></i> Downtown</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="photo-frame">
+            <div class="photo-placeholder workspace-featured">
+              <i class="fas fa-laptop"></i>
+              <span>Work Setup</span>
+            </div>
+          </div>
+          <div class="photo-info">
+            <h4>Creative Workspace</h4>
+            <p>Minimalist desk setup for productive coding and design sessions.</p>
+            <div class="photo-details">
+              <span><i class="fas fa-camera"></i> Smartphone</span>
+              <span><i class="fas fa-calendar"></i> 2024</span>
+              <span><i class="fas fa-map-marker-alt"></i> Home Office</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <div class="photo-frame">
+            <div class="photo-placeholder travel-featured">
+              <i class="fas fa-umbrella-beach"></i>
+              <span>Beach View</span>
+            </div>
+          </div>
+          <div class="photo-info">
+            <h4>Coastal Escape</h4>
+            <p>Serene beach landscape during a peaceful morning walk.</p>
+            <div class="photo-details">
+              <span><i class="fas fa-camera"></i> DSLR</span>
+              <span><i class="fas fa-calendar"></i> 2023</span>
+              <span><i class="fas fa-map-marker-alt"></i> Coastal Town</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photography Equipment -->
+  <section class="equipment-section reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Photography Gear</h2>
+        <p class="section-subtitle">Tools and equipment I use for my photography.</p>
+      </div>
+
+      <div class="equipment-grid">
+        <div class="equipment-card">
+          <div class="equipment-icon">
+            <i class="fas fa-camera"></i>
+          </div>
+          <h4>Main Camera</h4>
+          <p>DSLR with multiple lenses for versatile shooting.</p>
+          <div class="equipment-specs">
+            <span>24MP</span>
+            <span>4K Video</span>
+          </div>
+        </div>
+
+        <div class="equipment-card">
+          <div class="equipment-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h4>Smartphone</h4>
+          <p>High-quality mobile photography for quick captures.</p>
+          <div class="equipment-specs">
+            <span>48MP</span>
+            <span>Pro Mode</span>
+          </div>
+        </div>
+
+        <div class="equipment-card">
+          <div class="equipment-icon">
+            <i class="fas fa-sliders-h"></i>
+          </div>
+          <h4>Editing Software</h4>
+          <p>Professional tools for photo editing and enhancement.</p>
+          <div class="equipment-specs">
+            <span>Lightroom</span>
+            <span>Photoshop</span>
+          </div>
+        </div>
+
+        <div class="equipment-card">
+          <div class="equipment-icon">
+            <i class="fas fa-tripod"></i>
+          </div>
+          <h4>Accessories</h4>
+          <p>Essential gear for stable and creative shots.</p>
+          <div class="equipment-specs">
+            <span>Tripod</span>
+            <span>Filters</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-brand">
+      <h3>Stephano<span style="color:var(--accent)">.</span></h3>
+      <p>Creating modern, responsive web experiences with clean design and cutting-edge technology.</p>
+    </div>
+    
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+        <li><a href="projects.html"><i class="fas fa-code"></i> Projects</a></li>
+        <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-social">
+      <h4>Connect With Me</h4>
+      <p>Follow for updates and creative insights</p>
+      <div class="footer-social-links">
+        <a href="https://github.com" target="_blank" class="social-icon">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" class="social-icon">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="social-icon">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>© 2026 Stephano Socito. All rights reserved.</p>
+    <p>Designed & Developed with <i class="fas fa-heart" style="color: var(--accent);"></i> by Stephano</p>
+  </div>
+</footer>
+
+<script>
+/* Dark Mode */
+document.getElementById('theme').onclick = () =>
+  document.body.classList.toggle('dark');
+
+/* Mobile Menu */
+document.getElementById('menu').onclick = () =>
+  document.querySelector('.nav-links').classList.toggle('show');
+
+/* Close menu when clicking outside */
+document.addEventListener('click', (e) => {
+  const nav = document.querySelector('.nav-links');
+  const menuBtn = document.getElementById('menu');
+  
+  if (window.innerWidth <= 768 && 
+      !nav.contains(e.target) && 
+      !menuBtn.contains(e.target) && 
+      nav.classList.contains('show')) {
+    nav.classList.remove('show');
+  }
+});
+
+/* Close menu when clicking a link */
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      document.querySelector('.nav-links').classList.remove('show');
+    }
+  });
+});
+
+/* Reveal animation */
+document.querySelectorAll('.reveal').forEach(el => {
+  el.classList.add('active');
+});
+</script>
+
+</body>
+</html>

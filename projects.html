@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Stephano</title>
+<link rel="icon" type="image/x-icon" href="pics/favicon.ico">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="projects.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h3>Stephano<span style="color:var(--accent)">.</span></h3>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <i class="fas fa-moon" id="theme"></i>
+    <i class="fas fa-bars menu-btn" id="menu"></i>
+  </div>
+</header>
+
+<main>
+  <section class="featured-projects reveal">
+    <div class="section-container">
+      <div class="section-header">
+      <h1 class="projects-title gradient-text">My Projects</h1>
+      <p class="projects-subtitle">A collection of projects</p>
+      </div>
+
+      <div class="project-detail">
+       <div class="project-image">
+        <div class="project-img-container portfolio-img">
+          <img src="pics/previous port.png" alt="Portfolio Website Screenshot" class="project-img">
+          <div class="image-overlay">
+           <i class="fas fa-laptop-code"></i>
+           <span>Portfolio Website</span>
+         </div>
+        </div>
+       </div>
+        <div class="project-content">
+          <h3 class="project-name">Previous Portfolio</h3>
+          <p class="project-description">
+            My earlier personal portfolio website built with modern web technologies. 
+            This project showcases responsive design principles.
+          </p>
+          <div class="project-tech">
+            <h4>Technologies Used:</h4>
+            <div class="tech-stack">
+              <span class="tech-item">HTML</span>
+              <span class="tech-item">CSS</span>
+              <span class="tech-item">JavaScript</span>
+              <span class="tech-item">Responsive Design</span>
+            </div>
+          </div>
+          <div class="project-features">
+            <h4>Key Features:</h4>
+            <ul>
+              <li><i class="fas fa-check"></i> Fully responsive design</li>
+              <li><i class="fas fa-check"></i> Cross-browser compatibility</li>
+            </ul>
+          </div>
+            <a class="btn project-link" href="https://steph1616.github.io/WebPortfolio/" target="_blank">
+            <i class="fas fa-external-link-alt"></i> Visit My Previous Portfolio
+          </a>
+        </div>
+      </div>
+
+
+      <div class="project-detail reverse">
+        <div class="project-content">
+          <h3 class="project-name">Brader's Gym Website</h3>
+          <p class="project-description">
+            A comprehensive gym website with muscle module that will guide you and 
+            nutrition facts. Built as a real-world 
+            guide for the people who goes to Braders Gym.
+          </p>
+          <div class="project-tech">
+            <h4>Technologies Used:</h4>
+            <div class="tech-stack">
+              <span class="tech-item">React.js</span>
+              <span class="tech-item">Laravel</span>
+              <span class="tech-item">MySql</span>
+            </div>
+          </div>
+          <div class="project-features">
+            <h4>Key Features:</h4>
+            <ul>
+              <li><i class="fas fa-check"></i> Muscle Module</li>
+              <li><i class="fas fa-check"></i> Nutriotion Facts</li>
+              <li><i class="fas fa-check"></i> Contact</li>
+            </ul>
+          </div>
+          <a class="btn project-link" href="https://bradersgym.com" target="_blank">
+            <i class="fas fa-external-link-alt"></i> Visit Live Site
+          </a>
+        </div>
+<div class="project-image">
+  <div class="project-img-container gym-img">
+    <img src="pics/braders gym.png" alt="Gym Management System Screenshot" class="project-img">
+    <div class="image-overlay">
+      <i class="fas fa-dumbbell"></i>
+      <span>Gym Management System</span>
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-brand">
+      <h3>Stephano<span style="color:var(--accent)">.</span></h3>
+    </div>
+    
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+        <li><a href="projects.html"><i class="fas fa-code"></i> Projects</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-social">
+      <h4>Connect With Me</h4>
+      <p>Follow for updates and creative insights</p>
+      <div class="footer-social-links">
+        <a href="https://www.facebook.com/teptep.socito/" target="_blank" class="social-icon">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://github.com/Steph1616" target="_blank" class="social-icon">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/tsubukiii/" target="_blank" class="social-icon">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>© 2026 Stephano Socito. All rights reserved.</p>
+    <p>Designed & Developed with <i class="fas fa-heart" style="color: var(--accent);"></i> by Stephano</p>
+  </div>
+</footer>
+
+<script>
+const themeToggle = document.getElementById('theme');
+
+function getPreferredTheme() {
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme) {
+    return savedTheme;
+  }
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function applyTheme() {
+  const theme = getPreferredTheme();
+  if (theme === 'dark') {
+    document.body.classList.add('dark');
+    themeToggle.classList.remove('fa-moon');
+    themeToggle.classList.add('fa-sun');
+  } else {
+    document.body.classList.remove('dark');
+    themeToggle.classList.remove('fa-sun');
+    themeToggle.classList.add('fa-moon');
+  }
+}
+
+themeToggle.onclick = () => {
+  if (document.body.classList.contains('dark')) {
+    document.body.classList.remove('dark');
+    localStorage.setItem('theme', 'light');
+    themeToggle.classList.remove('fa-sun');
+    themeToggle.classList.add('fa-moon');
+  } else {
+    document.body.classList.add('dark');
+    localStorage.setItem('theme', 'dark');
+    themeToggle.classList.remove('fa-moon');
+    themeToggle.classList.add('fa-sun');
+  }
+};
+
+document.addEventListener('DOMContentLoaded', applyTheme);
+
+document.getElementById('menu').onclick = () =>
+  document.querySelector('.nav-links').classList.toggle('show');
+
+document.addEventListener('click', (e) => {
+  const nav = document.querySelector('.nav-links');
+  const menuBtn = document.getElementById('menu');
+  
+  if (window.innerWidth <= 768 && 
+      !nav.contains(e.target) && 
+      !menuBtn.contains(e.target) && 
+      nav.classList.contains('show')) {
+    nav.classList.remove('show');
+  }
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      document.querySelector('.nav-links').classList.remove('show');
+    }
+  });
+});
+
+document.querySelectorAll('.reveal').forEach(el => {
+  el.classList.add('active');
+});
+
+</script>
+
+</body>
+</html>

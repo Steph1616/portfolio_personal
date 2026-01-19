@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Stephano</title>
+<link rel="icon" type="image/x-icon" href="pics/favicon.ico">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="contact.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <h3>Stephano<span style="color:var(--accent)">.</span></h3>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+  </nav>
+  <div class="header-actions">
+    <i class="fas fa-moon" id="theme"></i>
+    <i class="fas fa-bars menu-btn" id="menu"></i>
+  </div>
+</header>
+
+<main>
+  <section class="contact-options-section reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title gradient-text">Connect With Me</h2>
+        <p class="section-subtitle">You can contact me with these social media accounts.</p>
+      </div>
+
+      <div class="contact-methods">
+        <div class="contact-method">
+          <div class="method-icon">
+            <i class="fas fa-share-alt"></i>
+          </div>
+          <div class="method-content">
+            <h3>Social Media</h3>
+            <p class="method-description">
+              Connect with me on updates and quick messages.
+            </p>
+            <div class="social-links">
+              <a href="https://www.facebook.com/teptep.socito/" target="_blank" class="social-link">
+                <i class="fab fa-facebook-f"></i>
+                <span>Facebook</span>
+              </a>
+             <a href="https://github.com/Steph1616" target="_blank" class="social-link">
+                <i class="fab fa-github"></i>
+                <span>Github</span>
+              </a>
+              <a href="mailto:socitostephano@gmail.com" target="_blank" class="social-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+              </a>
+              <a href="https://www.instagram.com/tsubukiii/" target="_blank" class="social-link">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-brand">
+      <h3>Stephano<span style="color:var(--accent)">.</span></h3>
+    </div>
+    
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="about.html"><i class="fas fa-user"></i> About</a></li>
+        <li><a href="projects.html"><i class="fas fa-code"></i> Projects</a></li>
+        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-social">
+      <h4>Connect With Me</h4>
+      <p>Follow for updates and creative insights</p>
+      <div class="footer-social-links">
+        <a href="https://www.facebook.com/teptep.socito/" target="_blank" class="social-icon">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://github.com/Steph1616" target="_blank" class="social-icon">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/tsubukiii/" target="_blank" class="social-icon">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>© 2026 Stephano Socito. All rights reserved.</p>
+    <p>Designed & Developed with <i class="fas fa-heart" style="color: var(--accent);"></i> by Stephano</p>
+  </div>
+</footer>
+
+<script>
+const themeToggle = document.getElementById('theme');
+
+function getPreferredTheme() {
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme) {
+    return savedTheme;
+  }
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function applyTheme() {
+  const theme = getPreferredTheme();
+  if (theme === 'dark') {
+    document.body.classList.add('dark');
+    themeToggle.classList.remove('fa-moon');
+    themeToggle.classList.add('fa-sun');
+  } else {
+    document.body.classList.remove('dark');
+    themeToggle.classList.remove('fa-sun');
+    themeToggle.classList.add('fa-moon');
+  }
+}
+
+themeToggle.onclick = () => {
+  if (document.body.classList.contains('dark')) {
+    document.body.classList.remove('dark');
+    localStorage.setItem('theme', 'light');
+    themeToggle.classList.remove('fa-sun');
+    themeToggle.classList.add('fa-moon');
+  } else {
+    document.body.classList.add('dark');
+    localStorage.setItem('theme', 'dark');
+    themeToggle.classList.remove('fa-moon');
+    themeToggle.classList.add('fa-sun');
+  }
+};
+
+document.addEventListener('DOMContentLoaded', applyTheme);
+
+document.getElementById('menu').onclick = () =>
+  document.querySelector('.nav-links').classList.toggle('show');
+
+document.addEventListener('click', (e) => {
+  const nav = document.querySelector('.nav-links');
+  const menuBtn = document.getElementById('menu');
+  
+  if (window.innerWidth <= 768 && 
+      !nav.contains(e.target) && 
+      !menuBtn.contains(e.target) && 
+      nav.classList.contains('show')) {
+    nav.classList.remove('show');
+  }
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      document.querySelector('.nav-links').classList.remove('show');
+    }
+  });
+});
+
+document.querySelectorAll('.reveal').forEach(el => {
+  el.classList.add('active');
+});
+</script>
+
+</body>
+</html>
